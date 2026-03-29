@@ -1,0 +1,6 @@
+*.tar.gz        # compressed archives
+*.save          # nano backup files
+*.log           # log files
+*.tmp           # temp files
+sandbox/        # scratch/test dirs
+backup/         # backup dirs

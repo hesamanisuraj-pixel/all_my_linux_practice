@@ -1,0 +1,50 @@
+System Report - Mon Mar 16 13:35:47 UTC 2026
+Hostname: DESKTOP-EEDDJ1E
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.8G     0  3.8G   0% /usr/lib/modules/6.6.87.2-microsoft-standard-WSL2
+none            3.8G  4.0K  3.8G   1% /mnt/wsl
+drivers         275G   98G  177G  36% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.9G  954G   1% /
+none            3.8G  156K  3.8G   1% /mnt/wslg
+none            3.8G     0  3.8G   0% /usr/lib/wsl/lib
+rootfs          3.8G  2.7M  3.8G   1% /init
+none            3.8G  860K  3.8G   1% /run
+none            3.8G     0  3.8G   0% /run/lock
+none            3.8G     0  3.8G   0% /run/shm
+none            3.8G   76K  3.8G   1% /mnt/wslg/versions.txt
+none            3.8G   76K  3.8G   1% /mnt/wslg/doc
+C:\             275G   98G  177G  36% /mnt/c
+D:\             200G  100M  200G   1% /mnt/d
+snapfuse         42M   42M     0 100% /snap/snapd/25939
+snapfuse         69M   69M     0 100% /snap/core22/2340
+snapfuse        4.5M  4.5M     0 100% /snap/tree/58
+tmpfs           773M   20K  773M   1% /run/user/1000
+268K	/home/suraj
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  21680 11856 ?        Ss   10:19   0:01 /sbin/init
+root           2  0.0  0.0   3052  1920 ?        Sl   10:19   0:00 /init
+root           7  0.0  0.0   3052  1920 ?        Sl   10:19   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          40  0.0  0.2  66672 18216 ?        S<s  10:19   0:00 /usr/lib/systemd/systemd-journald
+root          88  0.0  0.0  26448  6784 ?        Ss   10:19   0:02 /usr/lib/systemd/systemd-udevd
+root         102  0.0  0.0 302692  5892 ?        Ssl  10:19   0:00 snapfuse /var/lib/snapd/snaps/snapd_25939.snap /snap/snapd/25939 -o ro,nodev,allow_other,suid
+root         104  0.0  0.0 153044  1668 ?        Ssl  10:19   0:00 snapfuse /var/lib/snapd/snaps/tree_58.snap /snap/tree/58 -o ro,nodev,allow_other,suid
+root         105  0.0  0.0 153044  1668 ?        Ssl  10:19   0:00 snapfuse /var/lib/snapd/snaps/core22_2340.snap /snap/core22/2340 -o ro,nodev,allow_other,suid
+systemd+     132  0.0  0.1  21364 12288 ?        Ss   10:19   0:00 /usr/lib/systemd/systemd-resolved
+eth0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1400
+        inet 172.28.35.121  netmask 255.255.240.0  broadcast 172.28.47.255
+        inet6 fe80::215:5dff:fe75:452b  prefixlen 64  scopeid 0x20<link>
+        ether 00:15:5d:75:45:2b  txqueuelen 1000  (Ethernet)
+        RX packets 66  bytes 5964 (5.9 KB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 39  bytes 2434 (2.4 KB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
+        inet 127.0.0.1  netmask 255.0.0.0
+        inet6 ::1  prefixlen 128  scopeid 0x10<host>
+        loop  txqueuelen 1000  (Local Loopback)
+        RX packets 82  bytes 10655 (10.6 KB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 82  bytes 10655 (10.6 KB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
